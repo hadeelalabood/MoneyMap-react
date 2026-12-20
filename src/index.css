@@ -311,3 +311,9 @@ h2 {
 }
 .chart .chart_types {
 }
+/* --------------------insights--------------- */
+.insight-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}

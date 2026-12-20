@@ -39,12 +39,6 @@ export default function ExpenseForm({ onAddTrans }) {
       //confirmation message//
       setMessage("Transaction added succefully.");
       setMessageClass("success-message");
-
-      // createTransactionsTable();
-      // calculateTotalExpense();
-      // totalTransactions();
-      // changeCategoryPrizes();
-      // successMessage.textContent = "Transaction added succefully.";
     } else {
       if (currency === "0" || !currency) {
         setMessage("Please enter Amount above 0.");
@@ -88,6 +82,7 @@ export default function ExpenseForm({ onAddTrans }) {
         id="form"
         onSubmit={handleFormSubmit}
         onFocus={handleOnFocus}
+        noValidate
       >
         <h2>Add an expense</h2>
         <span className="subheading">A few details are all you need.</span>
@@ -188,7 +183,6 @@ function Message({ message, className }) {
   return (
     <div>
       <p className={className}>{message}</p>
-      {/* <p className="success-message"></p> */}
     </div>
   );
 }

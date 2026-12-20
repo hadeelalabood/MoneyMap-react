@@ -1,7 +1,6 @@
 import { useState } from "react";
 export default function TransactionsList({ transactions, onDeleteTrans }) {
   const [tableFilter, setTableFilter] = useState("all");
-  // const [activeTag, setActiveTag] = useState("all");
   const filteredTransactions =
     tableFilter === "all"
       ? transactions
@@ -24,11 +23,6 @@ export default function TransactionsList({ transactions, onDeleteTrans }) {
     if (isNaN(date.getTime())) {
       throw new Error("Invalid date value.");
     }
-    // if (inputMidnight.getTime() === today.getTime()) {
-    //   return "Today";
-    // } else if (inputMidnight.getTime() === yesterday.getTime()) {
-    //   return "Yesterday";
-    // } else
     return date.toLocaleDateString("en-US", {
       month: "short",
       day: "numeric",

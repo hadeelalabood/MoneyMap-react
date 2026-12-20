@@ -20,30 +20,6 @@ export default function SideBarMenu({ activeCanvas, onCanvasChange }) {
             <span>{menu.title}</span>
           </li>
         ))}
-        {/* <li id="overview" >
-          <span>
-            <ion-icon className="icon" name="map-outline"></ion-icon>
-          </span>
-          <span>Overview</span>
-        </li>
-        <li id="add-expense">
-          <span>
-            <ion-icon className="icon" name="add-outline"></ion-icon>
-          </span>
-          <span>Add expense</span>
-        </li>
-        <li id="transactions">
-          <span>
-            <ion-icon className="icon" name="file-tray-full-outline"></ion-icon>
-          </span>
-          <span>Transactions</span>
-        </li>
-        <li id="insights">
-          <span>
-            <ion-icon className="icon" name="podium-outline"></ion-icon>
-          </span>
-          <span>Insights</span>
-        </li> */}
       </ul>
     </div>
   );
