@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/MoneyMap-react/static/css/main.2d6cac0c.css",
+    "main.js": "/MoneyMap-react/static/js/main.64ca7305.js",
+    "index.html": "/MoneyMap-react/index.html",
+    "main.2d6cac0c.css.map": "/MoneyMap-react/static/css/main.2d6cac0c.css.map",
+    "main.64ca7305.js.map": "/MoneyMap-react/static/js/main.64ca7305.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2d6cac0c.css",
+    "static/js/main.64ca7305.js"
+  ]
+}
